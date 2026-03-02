@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/exames/enviar
+Content-Type: application/json
+
+{
+  "cpfPaciente": "123.456.789-00",
+  "nomePaciente": "Matheus Passos",
+  "codigoExame": "HEMOGRAMA_COMPLETO",
+  "resultado": "NORMAL",
+  "dataExame": "2026-03-02"
+}

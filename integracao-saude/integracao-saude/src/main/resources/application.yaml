@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+api:
+  siscan:
+    url: "https://api.saude.gov.br/siscan/v1/exames"
+    token: "seu_token_do_ministerio_da_saude_aqui"
+  conecta-recife:
+    url: "https://api.recife.pe.gov.br/conecta/v1/laudos"
+    token: "seu_token_da_prefeitura_aqui"
